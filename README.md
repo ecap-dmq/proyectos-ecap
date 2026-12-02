@@ -1,8 +1,8 @@
 # Mapa de proyectos de la Estación Científica Agua y Páramo
 
-El mapa utiliza `proyectos_ecap.csv` como fuente única de los proyectos. `proyectos_ecap.xlsx` es la versión editable de la misma base: contiene las mismas columnas y registros, con filtros y formatos para facilitar su mantenimiento. Al exportar la hoja `Proyectos` como CSV y recargar la página, los puntos, contadores, filtros y fichas informativas se reconstruyen automáticamente.
+El mapa utiliza `proyectos_ecap.csv` como fuente pública de los proyectos. `proyectos_ecap.xlsx` es la versión editable de la misma base: contiene las mismas columnas y registros, con filtros y formatos para facilitar su mantenimiento. Al exportar la hoja `Proyectos` como CSV y recargar la página, los puntos, contadores, filtros y fichas informativas se reconstruyen automáticamente.
 
-La versión pública está disponible en **[https://ecap-dmq.github.io/proyectos-ecap/](https://ecap-dmq.github.io/proyectos-ecap/)**.
+La versión pública está disponible en **[ecap-dmq.github.io/proyectos-ecap](https://ecap-dmq.github.io/proyectos-ecap/)**.
 
 ## Ejecutar el mapa localmente
 
@@ -120,7 +120,7 @@ El personal encargado de actualizar proyectos puede trabajar en la hoja `Proyect
 
 ## Actualizar la versión publicada en GitHub Pages
 
-El repositorio público es [https://github.com/ecap-dmq/proyectos-ecap](https://github.com/ecap-dmq/proyectos-ecap). La solución es completamente estática y usa rutas relativas, por lo que no requiere servidor de aplicaciones ni base SQL.
+El repositorio público es [ecap-dmq/proyectos-ecap](https://github.com/ecap-dmq/proyectos-ecap). La solución es completamente estática y usa rutas relativas, por lo que no requiere servidor de aplicaciones ni base SQL.
 
 Para publicar una actualización de la base:
 
@@ -129,6 +129,6 @@ Para publicar una actualización de la base:
 3. Subir también `proyectos_ecap.xlsx` para mantener sincronizada la versión editable.
 4. Confirmar ambos cambios mediante un commit en GitHub o con Git.
 5. Esperar a que GitHub Pages termine el despliegue.
-6. Abrir <https://github.com/ecap-dmq/proyectos-ecap/> y verificar el número de proyectos, los filtros y varios puntos.
+6. Abrir <https://ecap-dmq.github.io/proyectos-ecap/> y verificar el número de proyectos, los filtros y varios puntos.
 
 La versión pública contiene información y coordenadas exactas; cualquier fila nueva debe contar con autorización institucional antes de incorporarse.
